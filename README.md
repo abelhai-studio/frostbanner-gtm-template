@@ -77,7 +77,7 @@ Full guide: <https://frostbanner.com/guides/google-tag-manager/>
 
 ## Support
 
-support@frostbanner.com · Issues: <https://github.com/automatept-ai-pt/frostbanner-gtm-template/issues>
+support@frostbanner.com · Issues: <https://github.com/abelhai-studio/frostbanner-gtm-template/issues>
 
 ## License
 
